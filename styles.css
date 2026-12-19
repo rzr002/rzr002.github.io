@@ -353,6 +353,12 @@ h2 {
   align-items: stretch;
 }
 
+.pricing-grid.single {
+  grid-template-columns: 1fr;
+  max-width: 660px;
+  margin: 0 auto;
+}
+
 .price-card {
   background: var(--surface);
   border: 1px solid var(--border);
